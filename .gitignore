@@ -1,0 +1,7 @@
+*.png
+*.pth
+*.csv
+*.jpg
+
+.runs/
+.__pycache__/
